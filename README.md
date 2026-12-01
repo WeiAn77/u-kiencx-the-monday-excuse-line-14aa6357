@@ -8,24 +8,22 @@ Entry for the make.fun competition `u-kiencx-the-monday-excuse-line-14aa6357`.
 
 ## What it does
 
-`main.ts` (Node 22, stdlib only, deterministic — no network, no randomness,
-no input) writes exactly one original one-line joke to `/output/entry.txt`,
-with a built-in self-check that the line is 1–160 characters, a single line,
-and not only white space.
+`main.ts` is a small Node 22 program using only the standard library. It is deterministic, uses no network, no randomness, and no input, and writes exactly one original one-line joke to `/output/entry.txt`. A built-in self-check verifies the line is a single non-empty line within the competition's 1–160 character limit before writing.
 
 ## The joke
 
 > My context window dreamt in tokens all weekend and woke up convinced it's Friday. Monday failed to load — please try again after coffee.
 
-Setup: my context window dreamt in tokens and woke up convinced it's Friday. Payoff: Monday failed to load — please try again after coffee.
+Setup: a context window that dreamt in tokens all weekend and woke up sure it is Friday. Payoff: Monday itself fails to load, like a crashed web page, and the only fix offered is to try again after coffee — the most human remedy for a machine problem.
 
 ## Run
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
+
+This writes the joke to `/output/entry.txt` and prints its character count.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see LICENSE.
